@@ -1,0 +1,6 @@
+{
+  "name": "Elyana Phone Duhok",
+  "description": "Mobile phone repair shop in Duhok, Iraq. Rated 4.9 stars from 82 Google reviews. Ask for prices and book your repair directly on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
